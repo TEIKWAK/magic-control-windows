@@ -1,2 +1,56 @@
-# magic-control-windows
-Apple Magic Mouse Scroll, Swipe Gestures &amp; Cursor Utility for Windows 10 &amp; 11 — Official Links &amp; Guide (No Subscription)
+# Magic Control — Apple Magic Mouse Scroll & Gestures for Windows 10 & 11
+
+Make your **Apple Magic Mouse** feel truly native on **Windows 10 & Windows 11 (64-bit)** — smooth vertical & horizontal momentum scrolling, Back/Forward swipe gestures, click anti-slip stabilization, and 15-role custom cursors in one lightweight desktop app.
+
+> **Official Website:** [https://magic-control.pages.dev](https://magic-control.pages.dev/)
+> **한국어 안내 페이지:** [https://magic-control.pages.dev/ko](https://magic-control.pages.dev/ko)
+> **Direct Download (v4.5 · 1.1 MB · 7-Day Free Trial):** [Download MagicControl-v4.5-win-x64.zip](https://magic-control.pages.dev/downloads/MagicControl-v4.5-win-x64.zip)
+
+---
+
+## Key Features
+
+- **Smooth Vertical & Horizontal Scroll (`Magic Mouse Scroll`)**: 1–10 speed levels, natural or traditional direction, adjustable macOS-style momentum glide, and Shift horizontal scroll lock for Excel, Figma, and video timelines.
+- **Back / Forward Swipe Gestures**: Effortless browser & Explorer navigation with built-in vertical scroll guard timers and cooldowns to prevent accidental triggers.
+- **Click Anti-Slip Stabilization**: Eliminates missed clicks caused by slight finger drift on the touch surface, with an interactive 5-dot auto-diagnostic pad.
+- **15-Role Cursor Customizer**: Switch between Windows Color, macOS pointer set, or custom `.cur` / `.ani` / `.png` files per role with live cursor size scaling (5–25).
+- **Magic Mouse Isolation**: Applies speed, scroll, and click tuning exclusively to your Apple Magic Mouse while keeping regular wired/USB mice untouched.
+- **Built-In Live Test Hub & Bilingual UI**: Verify movement, clicks, vertical/horizontal scroll, and swipe gestures in real time (English & Korean).
+
+---
+
+## Pricing (No Subscription)
+
+- **7-Day Free Trial:** `$0` — Full access to every feature on Windows 10 & 11 with no credit card required.
+- **Magic Control v4.x Lifetime License:** **`$4.99 USD`** *(one-time payment, excl. local VAT/tax, 1 Windows PC, no recurring subscription)* — checkout & invoicing securely handled by Paddle.com.
+
+---
+
+## Useful Links
+
+- Official Home (EN): [https://magic-control.pages.dev/](https://magic-control.pages.dev/)
+- 공식 홈 (한국어): [https://magic-control.pages.dev/ko](https://magic-control.pages.dev/ko)
+- Magic Mouse Scroll on Windows: [https://magic-control.pages.dev/scroll](https://magic-control.pages.dev/scroll)
+- Setup Guide (EN): [https://magic-control.pages.dev/guide](https://magic-control.pages.dev/guide)
+- 2분 설치·설정 가이드 (KR): [https://magic-control.pages.dev/ko/guide](https://magic-control.pages.dev/ko/guide)
+- Pricing: [https://magic-control.pages.dev/pricing](https://magic-control.pages.dev/pricing)
+
+---
+
+## 한국어 요약 — 윈도우 10 · 11 애플 매직마우스 스크롤 & 제스처
+
+Windows 10 및 Windows 11에서 Apple 매직마우스를 블루투스로만 연결하면 기본 이동·클릭만 되고 스크롤과 제스처가 작동하지 않습니다. **Magic Control v4.5**는 원클릭 마법사만으로 아래 기능을 모두 활성화합니다:
+
+- 부드러운 세로·가로 탄력 스크롤 (1~10단계 속도 · 자연스러운 방향 · Shift 가로 잠금)
+- 브라우저/탐색기 뒤로·앞으로 스와이프 제스처 (세로 스크롤 보호 가드 탑재)
+- 클릭 씹힘 방지 보정 엔진 & 5점 자동 진단 패드
+- 15종 상황별 커서 모양 커스터마이저 (윈도우 컬러 / macOS 세트 / 커스텀 파일 · 실시간 크기 조절)
+- 매직마우스 전용 격리 적용 (일반 USB 마우스 감도 유지)
+- **7일 전체 기능 무료 체험** 후 구독 없는 **1회 $4.99 USD (부가세 별도) 영구 라이선스**
+
+👉 **[공식 한국어 사이트 바로가기](https://magic-control.pages.dev/ko)** | **[7일 무료 체험 다운로드 (1.1 MB)](https://magic-control.pages.dev/downloads/MagicControl-v4.5-win-x64.zip)**
+
+---
+
+*Published by **THE EDGE INDEX (Tei Kwak)**. Support: kwaktei94@gmail.com*
+*Note: This repository hosts product documentation and official links only. Apple and Magic Mouse are trademarks of Apple Inc., and Windows is a trademark of Microsoft Corporation.*
