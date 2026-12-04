@@ -1,10 +1,10 @@
-# Magic Control — Apple Magic Mouse Scroll & Gestures for Windows 10 & 11
+# Magic Control (MagicControl · 매직컨트롤 · 매직 컨트롤) — Apple Magic Mouse Windows Wheel & Magic Scroll for Windows 11 & 10
 
-Make your **Apple Magic Mouse** feel truly native on **Windows 10 & Windows 11 (64-bit)** — smooth vertical & horizontal momentum scrolling, Back/Forward swipe gestures, click anti-slip stabilization, and 15-role custom cursors in one lightweight desktop app.
+Make your **Apple Mouse** (**AppleMouse** / **Magic Mouse** / **MagicMouse** 2 & 3 USB-C · A3204 · PID 0323) feel truly native on **Windows 10 & Windows 11 (64-bit)** — fix **Magic Mouse Windows wheel** not working with smooth 125Hz **Magic Scroll** (**MagicScroll**) vertical & horizontal momentum, natural/reverse scroll direction, Back/Forward swipe gestures, click anti-slip stabilization, and 15-role macOS custom cursors in one lightweight desktop app.
 
-> **Official Website:** [https://magic-control.pages.dev](https://magic-control.pages.dev/)
-> **한국어 안내 페이지:** [https://magic-control.pages.dev/ko](https://magic-control.pages.dev/ko)
-> **Direct Download (v4.5 · 1.1 MB · 7-Day Free Trial):** [Download MagicControl-v4.5-win-x64.zip](https://magic-control.pages.dev/downloads/MagicControl-v4.5-win-x64.zip)
+> **Official Website (EN):** [https://magic-control.pages.dev](https://magic-control.pages.dev/)
+> **공식 한국어 홈페이지 (매직컨트롤):** [https://magic-control.pages.dev/ko](https://magic-control.pages.dev/ko)
+> **Direct Download (v4.1 · 1.1 MB · 7-Day Free Trial):** [Download MagicControl-v4.1-win-x64.zip](https://magic-control.pages.dev/downloads/MagicControl-v4.1-win-x64.zip)
 
 ---
 
@@ -29,26 +29,33 @@ Make your **Apple Magic Mouse** feel truly native on **Windows 10 & Windows 11 (
 ## Useful Links
 
 - Official Home (EN): [https://magic-control.pages.dev/](https://magic-control.pages.dev/)
-- 공식 홈 (한국어): [https://magic-control.pages.dev/ko](https://magic-control.pages.dev/ko)
-- Magic Mouse Scroll on Windows: [https://magic-control.pages.dev/scroll](https://magic-control.pages.dev/scroll)
+- 공식 홈 (매직컨트롤 한국어): [https://magic-control.pages.dev/ko](https://magic-control.pages.dev/ko)
+- Magic Mouse Scroll Fix (EN): [https://magic-control.pages.dev/scroll](https://magic-control.pages.dev/scroll)
+- 매직마우스 윈도우 휠 · 매직스크롤 해결 (KR): [https://magic-control.pages.dev/ko/scroll](https://magic-control.pages.dev/ko/scroll)
+- Magic Mouse Windows 11/10 Driver & Boot Camp Fix (EN): [https://magic-control.pages.dev/driver](https://magic-control.pages.dev/driver)
+- 매직마우스 윈도우 드라이버 · 부트캠프 오류 해결 (KR): [https://magic-control.pages.dev/ko/driver](https://magic-control.pages.dev/ko/driver)
+- USB-C Magic Mouse 3 / PID 0323 Driver Fix (EN): [https://magic-control.pages.dev/usb-c](https://magic-control.pages.dev/usb-c)
+- 매직마우스 3 USB-C (A3204 · PID 0323) 해결 (KR): [https://magic-control.pages.dev/ko/usb-c](https://magic-control.pages.dev/ko/usb-c)
+- Magic Mouse Gestures, Horizontal Scroll & Click Fix (EN): [https://magic-control.pages.dev/gestures](https://magic-control.pages.dev/gestures)
+- 매직마우스 제스처 · 가로 스크롤 · 방향 반전 · 클릭 씹힘 (KR): [https://magic-control.pages.dev/ko/gestures](https://magic-control.pages.dev/ko/gestures)
 - Setup Guide (EN): [https://magic-control.pages.dev/guide](https://magic-control.pages.dev/guide)
 - 2분 설치·설정 가이드 (KR): [https://magic-control.pages.dev/ko/guide](https://magic-control.pages.dev/ko/guide)
 - Pricing: [https://magic-control.pages.dev/pricing](https://magic-control.pages.dev/pricing)
 
 ---
 
-## 한국어 요약 — 윈도우 10 · 11 애플 매직마우스 스크롤 & 제스처
+## 한국어 요약 — 매직컨트롤 (매직 컨트롤 · Magic Control) | 매직마우스 윈도우 휠 · 매직스크롤
 
-Windows 10 및 Windows 11에서 Apple 매직마우스를 블루투스로만 연결하면 기본 이동·클릭만 되고 스크롤과 제스처가 작동하지 않습니다. **Magic Control v4.5**는 원클릭 마법사만으로 아래 기능을 모두 활성화합니다:
+Windows 10 및 Windows 11에서 **애플 마우스(애플마우스)** · **매직 마우스(매직마우스)** 2세대·3세대(USB-C / A3204 / PID 0323)를 블루투스로만 연결하면 기본 이동·클릭만 되고 **매직마우스 윈도우휠(매직 마우스 윈도우 휠)**과 **매직스크롤(매직 스크롤)**이 작동하지 않습니다. **매직컨트롤(Magic Control v4.1)**은 구형 부트캠프 드라이버(`AppleWirelessMouse64.exe`)로도 안 되는 USB-C 모델까지 원클릭으로 완벽 지원합니다:
 
 - 부드러운 세로·가로 탄력 스크롤 (1~10단계 속도 · 자연스러운 방향 · Shift 가로 잠금)
 - 브라우저/탐색기 뒤로·앞으로 스와이프 제스처 (세로 스크롤 보호 가드 탑재)
 - 클릭 씹힘 방지 보정 엔진 & 5점 자동 진단 패드
-- 15종 상황별 커서 모양 커스터마이저 (윈도우 컬러 / macOS 세트 / 커스텀 파일 · 실시간 크기 조절)
+- 15종 상황별 커서 모양 커스텀 (윈도우 컬러 / macOS 세트 / 커스텀 파일 · 실시간 크기 조절)
 - 매직마우스 전용 격리 적용 (일반 USB 마우스 감도 유지)
 - **7일 전체 기능 무료 체험** 후 구독 없는 **1회 $4.99 USD (부가세 별도) 영구 라이선스**
 
-👉 **[공식 한국어 사이트 바로가기](https://magic-control.pages.dev/ko)** | **[7일 무료 체험 다운로드 (1.1 MB)](https://magic-control.pages.dev/downloads/MagicControl-v4.5-win-x64.zip)**
+👉 **[공식 한국어 사이트 바로가기](https://magic-control.pages.dev/ko)** | **[7일 무료 체험 다운로드 (1.1 MB)](https://magic-control.pages.dev/downloads/MagicControl-v4.1-win-x64.zip)**
 
 ---
 
