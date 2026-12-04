@@ -1,6 +1,6 @@
-# Magic Control (MagicControl · 매직컨트롤 · 매직 컨트롤) — Apple Magic Mouse Windows Wheel & Magic Scroll for Windows 11 & 10
+# Magic Control (MagicControl · 매직컨트롤 · 매직 컨트롤) — Apple Magic Mouse 2 C-Type & USB-C Scroll & Driver for Windows 11 & 10
 
-Make your **Apple Mouse** (**AppleMouse** / **Magic Mouse** / **MagicMouse** 2 & 3 USB-C · A3204 · PID 0323) feel truly native on **Windows 10 & Windows 11 (64-bit)** — fix **Magic Mouse Windows wheel** not working with smooth 125Hz **Magic Scroll** (**MagicScroll**) vertical & horizontal momentum, natural/reverse scroll direction, Back/Forward swipe gestures, click anti-slip stabilization, and 15-role macOS custom cursors in one lightweight desktop app.
+Make your **Apple Mouse** (**AppleMouse** / **Magic Mouse 2 C type** / **Magic Mouse 2 USB-C** / **MagicMouse** 2 & 3 · models `A3204`, `MXK53` White, `MXK63` Black, `A1657`, `MK2E3`, `MMMQ3`, `PID 0323` / `0269`) feel truly native on **Windows 10 & Windows 11 (24H2 / 25H2, 64-bit)** — fix **Magic Mouse Windows wheel** not working with smooth 125Hz **Magic Scroll** (**MagicScroll**) on 60Hz/120Hz/144Hz monitors across Chrome, Edge, Excel, Photoshop, Premiere Pro, Figma, VS Code, Notion, Word & PDF.
 
 > **Official Website (EN):** [https://magic-control.pages.dev](https://magic-control.pages.dev/)
 > **공식 한국어 홈페이지 (매직컨트롤):** [https://magic-control.pages.dev/ko](https://magic-control.pages.dev/ko)
@@ -44,9 +44,9 @@ Make your **Apple Mouse** (**AppleMouse** / **Magic Mouse** / **MagicMouse** 2 &
 
 ---
 
-## 한국어 요약 — 매직컨트롤 (매직 컨트롤 · Magic Control) | 매직마우스 윈도우 휠 · 매직스크롤
+## 한국어 요약 — 매직컨트롤 (매직 컨트롤 · Magic Control) | 매직마우스 2 C타입 · 윈도우 휠 · 매직스크롤
 
-Windows 10 및 Windows 11에서 **애플 마우스(애플마우스)** · **매직 마우스(매직마우스)** 2세대·3세대(USB-C / A3204 / PID 0323)를 블루투스로만 연결하면 기본 이동·클릭만 되고 **매직마우스 윈도우휠(매직 마우스 윈도우 휠)**과 **매직스크롤(매직 스크롤)**이 작동하지 않습니다. **매직컨트롤(Magic Control v4.1)**은 구형 부트캠프 드라이버(`AppleWirelessMouse64.exe`)로도 안 되는 USB-C 모델까지 원클릭으로 완벽 지원합니다:
+Windows 10 및 Windows 11(24H2/25H2)에서 **애플 마우스(애플마우스)** · **신형 매직마우스 2 C타입 / USB-C** (`A3204` · `MXK53` 화이트 · `MXK63` 블랙 · `PID 0323`) 및 라이트닝 모델(`A1657` · `MK2E3` · `MMMQ3`)을 블루투스로만 연결하면 기본 이동·클릭만 되고 **매직마우스 윈도우휠(매직 마우스 윈도우 휠)**과 **매직스크롤(매직 스크롤)**이 작동하지 않습니다. **매직컨트롤(Magic Control v4.1)**은 구형 부트캠프 드라이버(`AppleWirelessMouse64.exe`)로도 안 되는 C타입 모델까지 원클릭으로 완벽 지원하며, 크롬·엣지·엑셀·포토샵·프리미어·피그마·VS Code·노션·카카오톡·144Hz 모니터에서 부드럽게 작동합니다:
 
 - 부드러운 세로·가로 탄력 스크롤 (1~10단계 속도 · 자연스러운 방향 · Shift 가로 잠금)
 - 브라우저/탐색기 뒤로·앞으로 스와이프 제스처 (세로 스크롤 보호 가드 탑재)
